@@ -1,0 +1,26 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Backend: uvicorn dev",
+			"type": "shell",
+			"command": "cd backend; uvicorn main:app --reload",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Frontend: vite dev",
+			"type": "shell",
+			"command": "cd frontend; npm run dev",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Backend: uvicorn dev",
+			"type": "shell",
+			"command": "cd backend; uvicorn main:app --reload",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
